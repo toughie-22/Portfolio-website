@@ -383,7 +383,7 @@ const App = () => {
                   Swipe to Explore Lab
                 </div>
               </div>
-              <div className="min-w-[1000px] flex justify-center gap-12 md:gap-20 items-center relative py-10">
+              <div className="min-w-[1200px] flex justify-center gap-20 md:gap-32 items-center relative py-10">
                 {/* Connection Lines Background */}
                 <div className="absolute top-1/2 left-0 w-full h-[2px] bg-slate-200 dark:bg-slate-800 -translate-y-1/2 z-0" />
                 
@@ -536,8 +536,8 @@ const ArchitectureNode = ({ icon, label, sub, color, borderColor, bgColor }) => 
     <div className={`p-6 rounded-2xl border ${borderColor} ${bgColor} ${color} shadow-lg transition-transform hover:scale-110 cursor-pointer`}>
       {icon}
     </div>
-    <div className="mt-4 text-center w-40">
-      <p className="font-bold whitespace-nowrap">{label}</p>
+    <div className="mt-4 text-center w-48">
+      <p className="font-bold leading-tight mb-1">{label}</p>
       <p className="text-[10px] text-slate-500 uppercase tracking-widest">{sub}</p>
     </div>
   </div>
