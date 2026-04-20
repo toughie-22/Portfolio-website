@@ -383,7 +383,7 @@ const App = () => {
                   Swipe to Explore Lab
                 </div>
               </div>
-              <div className="min-w-[1200px] flex justify-center gap-20 md:gap-32 items-center relative py-10">
+              <div className="min-w-[1200px] flex justify-start gap-20 md:gap-32 items-center relative py-10 px-10">
                 {/* Connection Lines Background */}
                 <div className="absolute top-1/2 left-0 w-full h-[2px] bg-slate-200 dark:bg-slate-800 -translate-y-1/2 z-0" />
                 
