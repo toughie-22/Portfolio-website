@@ -383,7 +383,7 @@ const App = () => {
                   Swipe to Explore Lab
                 </div>
               </div>
-              <div className="min-w-[800px] flex justify-between items-center relative py-10">
+              <div className="min-w-[1000px] flex justify-center gap-12 md:gap-20 items-center relative py-10">
                 {/* Connection Lines Background */}
                 <div className="absolute top-1/2 left-0 w-full h-[2px] bg-slate-200 dark:bg-slate-800 -translate-y-1/2 z-0" />
                 
@@ -548,7 +548,7 @@ const Arrow = () => (
     <motion.div 
       animate={{ x: [0, 10, 0] }}
       transition={{ repeat: Infinity, duration: 1.5 }}
-      className="w-12 h-[2px] bg-blue-400 dark:bg-cyan-500/50"
+      className="w-20 h-[2px] bg-blue-400 dark:bg-cyan-500/50"
     />
   </div>
 );
